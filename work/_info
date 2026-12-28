@@ -1,0 +1,231 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/Users/8hang/Downloads/cpu
+T_opt
+!i145 1
+!i144 0
+!s110 1798434202
+VWVLeKYM`K2GQXPlNdh2oS2
+04 6 4 work cpu_tb fast 0
+=1-40ec99bb1fed-6b31ed99-1f1-4600
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U8 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+valu
+Z3 2src/alu.sv|src/control_unit.sv|src/register_file.sv|src/imm_gen.sv|src/data_mem.sv|src/instruction_mem.sv|src/cpu_single_cycle.sv|tb/cpu_tb.sv
+Z4 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z5 !s110 1798434154
+!i10b 1
+!s100 ?UMz@OhR]kV]3AMh@O[O;0
+ISX^>z58S;o3?IFY2V^HX61
+S1
+R2
+Z6 w1798403835
+8src/alu.sv
+Fsrc/alu.sv
+!i122 2
+L0 1 26
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z9 !s108 1798434153.000000
+Z10 !s107 tb/cpu_tb.sv|src/cpu_single_cycle.sv|src/instruction_mem.sv|src/data_mem.sv|src/imm_gen.sv|src/register_file.sv|src/control_unit.sv|src/alu.sv|
+Z11 !s90 -reportprogress|300|-sv|src/alu.sv|src/control_unit.sv|src/register_file.sv|src/imm_gen.sv|src/data_mem.sv|src/instruction_mem.sv|src/cpu_single_cycle.sv|tb/cpu_tb.sv|
+!i113 0
+Z12 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 tCvgOpt 0 defaultOptions 1085333592
+vcontrol_unit
+R3
+R4
+R5
+!i10b 1
+!s100 7^UK5Be]ci3lJb>fVLNFQ2
+IRj4>QR<Q1MC`MZ;7TmNea2
+S1
+R2
+R6
+8src/control_unit.sv
+Fsrc/control_unit.sv
+!i122 2
+L0 1 73
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vcpu_single_cycle
+R3
+R4
+R5
+!i10b 1
+!s100 OR?[mCF=6bPdVNV=aa>]h1
+Ik=U;kN77[RV2gbI0RE<M;3
+S1
+R2
+w1798414465
+8src/cpu_single_cycle.sv
+Fsrc/cpu_single_cycle.sv
+!i122 2
+L0 1 64
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vcpu_tb
+R3
+R4
+R5
+!i10b 1
+!s100 RR8[j3Sk1[0Ye5eDeUGFL0
+Ii;TS`d`Oj?c4KJz7`h@WP0
+S1
+R2
+w1798433897
+8tb/cpu_tb.sv
+Ftb/cpu_tb.sv
+!i122 2
+L0 5 37
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vdata_mem
+R3
+R4
+R5
+!i10b 1
+!s100 `fAVi:9`Wf@b`bShK[]LC2
+Ii^Fl^3F[aVzWAa0?6A3W_3
+S1
+R2
+R6
+8src/data_mem.sv
+Fsrc/data_mem.sv
+!i122 2
+L0 1 13
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vimm_gen
+R3
+R4
+R5
+!i10b 1
+!s100 FOCF[m[G7RF6ecX2R@NMj1
+I5Z^Z@?mzogPgQ14nEFc]A0
+S1
+R2
+w1798406393
+8src/imm_gen.sv
+Fsrc/imm_gen.sv
+!i122 2
+L0 1 19
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vinstruction_mem
+R3
+R4
+R5
+!i10b 1
+!s100 oh^lmCDg?aSUof6T0@]O]1
+IUh]2h1^Rke?zZ=`DWcI4V3
+S1
+R2
+w1798425806
+8src/instruction_mem.sv
+Fsrc/instruction_mem.sv
+!i122 2
+L0 1 11
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+vregister_file
+R3
+R4
+R5
+!i10b 1
+!s100 Mk]lH0:jk3R=:i[YW3mE00
+IeXzZl=blHS7X9S7@c5`a<2
+S1
+R2
+w1798413606
+8src/register_file.sv
+Fsrc/register_file.sv
+!i122 2
+L0 1 18
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13

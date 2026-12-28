@@ -1,0 +1,9 @@
+00A00093  // 0:  addi x1, x0, 10    counter = 10
+00000113  // 4:  addi x2, x0, 0     sum = 0
+00008863  // 8:  beq  x1, x0, +16   if counter == 0, go to 24
+00110133  // 12: add  x2, x2, x1    sum = sum + counter
+FFF08093  // 16: addi x1, x1, -1    counter = counter - 1
+FF5FF06F  // 20: jal  x0, -12       go back to 8
+00202023  // 24: sw   x2, 0(x0)     save the answer
+0E202E23  // 28: sw   x2, 252(x0)   signal "finished"
+0000006F  // 32: jal  x0, 0         stop here

@@ -1,0 +1,8 @@
+2 12 control_unit 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 142 0
+2 7 imm_gen 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 59 0
+2 13 register_file 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 40 0
+2 3 alu 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 72 0
+2 16 cpu_single_cycle 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 136 0
+2 15 instruction_mem 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 15 0
+2 8 data_mem 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 28 0
+1 6 cpu_tb 4 fast 33 C:/Users/8hang/Downloads/cpu/work 0 0 0 0 90 0
