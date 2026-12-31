@@ -1,0 +1,5 @@
+- instruction fetch 
+- instruction decode
+- execute 
+- memory (read and write)
+- write back (results in registers)

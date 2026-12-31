@@ -6,8 +6,8 @@ module data_mem (
     logic [31:0] ram [255:0];
 
     always_ff @(posedge clk)
-        if (we) ram[addr[7:2]] <= wd;
+        if (we) ram[addr[9:2]] <= wd;
 
-    assign rd = ram[addr[7:2]];
+    assign rd = ram[addr[9:2]];
 
 endmodule

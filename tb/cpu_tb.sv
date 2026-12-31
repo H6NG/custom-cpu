@@ -31,7 +31,7 @@ module cpu_tb;
                 else
                     $display("FAIL: answer = %0d, expected %0d", u_dmem.ram[0], EXPECTED);
                 $display("cycles = %0d, CPI = %.2f", cycles, real'(cycles) / INSTRUCTIONS);
-                $finish;
+                $finish; // CPI is cycle(s) per instructions
             end
             else if (cycles >= MAX_CYCLES) begin
                 $display("FAIL: did not finish in %0d cycles", MAX_CYCLES);

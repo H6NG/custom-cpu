@@ -6,6 +6,6 @@ module instruction_mem (
 
     initial
         $readmemh("program.hex", rom);
-    assign instr = rom[addr[7:2]];
+    assign instr = rom[addr[9:2]];
 
 endmodule
